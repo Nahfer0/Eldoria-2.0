@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>El Reino de Eldoria - Aventura Medieval</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>El Reino de Eldoria</h1>
+    <p id="mensaje" aria-live="polite"></p>
+  </header>
+<div id="barra-progreso-container" aria-label="Progreso de la historia">
+  <progress id="barra-progreso" value="0" max="100"></progress>
+</div>
+
+
+  <main>
+    <section id="intro-section" aria-label="Introducción del juego">
+      <h2>Bienvenido aventurero</h2>
+      <form id="nombre-form" aria-describedby="intro-desc">
+        <p id="intro-desc">Por favor, escribe tu nombre para comenzar la aventura.</p>
+        <label for="nombre">Nombre del aventurero:</label>
+        <input type="text" id="nombre" name="nombre" required minlength="2" autocomplete="off" />
+        <button type="submit">Comenzar aventura</button>
+      </form>
+    </section>
+
+    <section id="aventura-section" class="hidden" aria-label="Sección de aventura">
+      <article id="historia" tabindex="0" aria-live="polite" aria-atomic="true"></article>
+      <nav id="opciones" aria-label="Opciones de decisión"></nav>
+      <button id="reiniciar" class="hidden" aria-label="Reiniciar juego">Reiniciar Juego</button>
+    </section>
+  </main>
+
+  <footer>
+    <p style="text-align:center; font-size:0.8rem; color:#7b6f6f; margin-top:30px;">
+      Proyecto de simulador - Elige tu aventura - Nahuel Ares
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

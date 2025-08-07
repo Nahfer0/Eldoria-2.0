@@ -1,0 +1,135 @@
+
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #3e2c23, #d1c4b2);
+  color: #f5f1e9;
+  margin: 0; padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+h1, h2 {
+  font-family: 'MedievalSharp', cursive;
+  text-align: center;
+  color: #eed9b7;
+  text-shadow: 2px 2px 4px #523a28;
+}
+
+header {
+  margin-bottom: 25px;
+}
+
+#mensaje {
+  text-align: center;
+  font-style: italic;
+  color: #c9b289;
+  margin-top: 5px;
+  min-height: 24px;
+}
+
+main {
+  max-width: 650px;
+  margin: 0 auto;
+  background: rgba(57, 39, 21, 0.85);
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 4px 6px 15px rgba(0,0,0,0.6);
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  background-color: #8b6c42;
+  border: 2px solid #cbb77a;
+  color: #f5f1e9;
+  padding: 12px 20px;
+  margin: 12px 8px 0 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 2px 3px 8px #4d3e25;
+  transition: background-color 0.4s ease, border-color 0.4s ease;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+
+button:hover,
+button:focus {
+  background-color: #cbb77a;
+  border-color: #8b6c42;
+  color: #3e2c23;
+  outline: none;
+}
+
+#opciones button {
+  margin: 8px 0;
+}
+
+#historia {
+  margin-bottom: 25px;
+  font-size: 1.25rem;
+  min-height: 160px;
+  line-height: 1.6;
+  padding: 18px 15px;
+  background: rgba(227, 211, 183, 0.9);
+  color: #3e2c23;
+  border-radius: 12px;
+  box-shadow: inset 1px 1px 5px #b19e77;
+  white-space: pre-line;
+  font-family: 'Georgia', serif;
+  user-select: text;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 2px solid #cbb77a;
+  background-color: #f4efd7;
+  box-shadow: inset 1px 1px 4px #d4c59f;
+  color: #3e2c23;
+  font-family: 'Georgia', serif;
+  margin-top: 6px;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #8b6c42;
+  background-color: #fffbea;
+}
+
+footer p {
+  font-family: 'Georgia', serif;
+}
+
+
+#barra-progreso-container {
+  width: 100%;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+#barra-progreso {
+  width: 100%;
+  height: 20px;
+  appearance: none;
+}
+
+#barra-progreso::-webkit-progress-bar {
+  background-color: #eee;
+  border-radius: 10px;
+}
+
+#barra-progreso::-webkit-progress-value {
+  background-color: #4caf50;
+  border-radius: 10px;
+}
